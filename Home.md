@@ -4,14 +4,14 @@ Here you will find all you need to configure the BungeecordEssentials plugin!
 # Permissions:
 [BungeecordEssentials.StaffChat](https://github.com/bobyjones/BungeecordEssentials/wiki/Permissions#bungeecordessentialsstaffchat)
 
-[BungeecordEssentials.report](https://github.com/bobyjones/BungeecordEssentials/wiki/Permissions#report)
+[BungeecordEssentials.report](https://github.com/bobyjones/BungeecordEssentials/wiki/Permissions#bungeecordessentialsreport)
 
-[BungeecordEssentials.seereport](https://github.com/bobyjones/BungeecordEssentials/wiki/Permissions#seereport)
+[BungeecordEssentials.seereport](https://github.com/bobyjones/BungeecordEssentials/wiki/Permissions#bungeecordessentialsseereport)
 
-[BungeecordEssentials.Announce](https://github.com/bobyjones/BungeecordEssentials/wiki/Permissions#Announce)
+[BungeecordEssentials.Announce](https://github.com/bobyjones/BungeecordEssentials/wiki/Permissions#bungeecordessentialsAnnounce)
 
-[BungeecordEssentials.Tempban](https://github.com/bobyjones/BungeecordEssentials/wiki/Permissions#Tempban)
+[BungeecordEssentials.Tempban](https://github.com/bobyjones/BungeecordEssentials/wiki/Permissions#bungeecordessentialsTempban)
 
-[BungeecordEssentials.unban](https://github.com/bobyjones/BungeecordEssentials/wiki/Permissions#unban)
+[BungeecordEssentials.unban](https://github.com/bobyjones/BungeecordEssentials/wiki/Permissions#bungeecordessentialsunban)
 
-[BungeecordEssentials.Kick](https://github.com/bobyjones/BungeecordEssentials/wiki/Permissions#Kick)
+[BungeecordEssentials.Kick](https://github.com/bobyjones/BungeecordEssentials/wiki/Permissions#bungeecordessentialsKick)
