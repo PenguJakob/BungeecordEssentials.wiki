@@ -1,7 +1,7 @@
 Welcome to the BungeecordEssentials wiki!
 Here you will find all you need to configure the BungeecordEssentials plugin!
 
-# Permissions:
+# [Permissions](https://github.com/bobyjones/BungeecordEssentials/wiki/Permissions#permissions):
 [BungeecordEssentials.StaffChat](https://github.com/bobyjones/BungeecordEssentials/wiki/Permissions#bungeecordessentialsstaffchat)
 
 [BungeecordEssentials.report](https://github.com/bobyjones/BungeecordEssentials/wiki/Permissions#bungeecordessentialsreport)
