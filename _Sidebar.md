@@ -1,3 +1,4 @@
 [Home](https://github.com/bobyjones/BungeecordEssentials/wiki)
 ### Getting started
+* [Setting Up the Plugin](https://github.com/bobyjones/BungeecordEssentials/wiki/SetUp)
 * [Permissions](https://github.com/bobyjones/BungeecordEssentials/wiki/Permissions)
