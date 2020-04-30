@@ -2,3 +2,9 @@
 ### Getting started
 * [Setting Up the Plugin](https://github.com/bobyjones/BungeecordEssentials/wiki/SetUp)
 * [Permissions](https://github.com/bobyjones/BungeecordEssentials/wiki/Permissions)
+
+### config and features
+* Header and Footer
+* Staff Chat
+* Punishments
+* Announce
