@@ -4,7 +4,6 @@
 * [Permissions/Commands](https://github.com/bobyjones/BungeecordEssentials/wiki/Permissions-Commands)
 
 ### config and features
-* Header and Footer
-* Staff Chat
-* Punishments
-* Announce
+* [Header and footer](https://github.com/bobyjones/BungeecordEssentials/wiki/Config-And-Features#header-and-footer)
+* [Staff Chat](https://github.com/bobyjones/BungeecordEssentials/wiki/Config-And-Features#staff-chat)
+* [Punishments](https://github.com/bobyjones/BungeecordEssentials/wiki/Config-And-Features#punishments)
