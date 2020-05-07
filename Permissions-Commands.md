@@ -69,3 +69,9 @@ Permanently mutes someone from chatting in all servers
 **Command:** /unmute player
 
 Unmutes any temp muted or permuted players
+
+### BungeecordEssentials.Message
+
+**Command:** /msg player message
+
+sends a message to any player on the network
