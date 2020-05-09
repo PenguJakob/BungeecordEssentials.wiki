@@ -75,3 +75,21 @@ Unmutes any temp muted or permuted players
 **Command:** /msg player message
 
 sends a message to any player on the network
+
+### BungeecordEssentials.updatenotif
+
+Sends player a notification if the plugin is out of date
+
+### BungeecordEssentials.Maintenance
+
+**Command:** /Maintenance reason or /Maintenance to turn off
+
+Puts the network in maintenance mode players without the BungeecordEssentials.Maintenance or BungeecordEssentials.MaintenanceBypass will not be able to join the server
+
+### BungeecordEssentials.MaintenanceBypass
+
+lets player join during Maintenance
+
+### Command: /hub
+
+Look at this for more info
