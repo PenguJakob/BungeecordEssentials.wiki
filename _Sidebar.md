@@ -7,4 +7,4 @@
 * [Header and footer](https://github.com/bobyjones/BungeecordEssentials/wiki/Config-And-Features#header-and-footer)
 * [Staff Chat](https://github.com/bobyjones/BungeecordEssentials/wiki/Config-And-Features#staff-chat)
 * [Punishments](https://github.com/bobyjones/BungeecordEssentials/wiki/Config-And-Features#punishments)
-* [Hub-Command](https://github.com/bobyjones/BungeecordEssentials/wiki/Config-And-Features#Hub Command)
+* [Hub Command](https://github.com/bobyjones/BungeecordEssentials/wiki/Config-And-Features#Hub-Command)
