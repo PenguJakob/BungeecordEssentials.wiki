@@ -34,9 +34,10 @@ and it would come up in staff chat(without the #).
 
 staff chat also broadcasts to all staff on all servers!
 
-The config for staff chat looks like this:
+The message for staff chat looks like this:
 
 `StaffChat_Message: "&8[&aSC&8] &a%PLAYER%&8: &7%MESSAGE%"`
+the config looks like this:
 
 `Chat_Beginner: "# "`
 
@@ -122,3 +123,29 @@ This command can be used to kick any player on the network off the server.
 Usage: /kick player reason
 
 ![Screenshot_13](https://user-images.githubusercontent.com/16159410/80852215-6cac5f00-8bec-11ea-87cb-70198ee0854a.png)
+
+
+# Hub command
+
+This is a fully customizable command that can transport your players to the hub of your network!
+
+The config for this is as following:
+
+
+`Hub_Command_Enabbled: true`
+
+
+This one is self-explanatory is enables and disables the command
+
+
+
+`Hub_Command: "hub"`
+
+
+This changes what you type so /hub or you can change it to lobby and you would do /lobby
+
+
+`Hub_Server: lobby`
+
+
+This is what server the player will be sent to it must be the same as the bungeecord config!!!
